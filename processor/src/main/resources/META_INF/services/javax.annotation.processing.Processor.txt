@@ -1,0 +1,1 @@
+com.sivon.processor.ViewBindProcessor   # 指定处理器全类名

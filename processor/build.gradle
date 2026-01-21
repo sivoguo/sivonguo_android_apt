@@ -1,0 +1,21 @@
+plugins {
+    id 'java-library'
+}
+java {
+    sourceCompatibility JavaVersion.VERSION_11
+    targetCompatibility JavaVersion.VERSION_11
+}
+
+
+dependencies {
+
+    implementation project(':annotations')
+    implementation project(':api')
+
+    // AutoService依赖 - 使用 annotationProcessor 而不是 implementation
+    annotationProcessor 'com.google.auto.service:auto-service:1.0.1'
+    compileOnly 'com.google.auto.service:auto-service:1.0.1'
+
+
+
+}
